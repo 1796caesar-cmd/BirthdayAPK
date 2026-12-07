@@ -13,6 +13,10 @@ final class HolidayStore {
  static final String URL="https://raw.githubusercontent.com/1796caesar-cmd/BirthdayAPK/main/app/src/main/assets/holidays.json";
  static final String[] CATEGORIES={"state","religious","professional","international","forestry","environment","memorial","thematic","custom"};
  static final String[] LABELS={"Державне свято","Релігійне свято","Професійне свято","Міжнародний день","Лісівниче свято","Екологічна дата","Пам’ятна дата","Тематичне свято","Власне свято"};
+ static final int[] COLORS={0xff2563eb,0xff9333ea,0xffc2410c,0xff0891b2,0xff166534,0xff65a30d,0xff64748b,0xffdb2777,0xffa16207};
+ static int color(String category){int i=Arrays.asList(CATEGORIES).indexOf(category);return COLORS[i<0?8:i];}
+ static boolean starred(Context c,String category){return prefs(c).getBoolean("star_"+category,false);}
+ static void star(Context c,String category,boolean value){prefs(c).edit().putBoolean("star_"+category,value).apply();}
  static SharedPreferences prefs(Context c){return c.getSharedPreferences("holidays",0);}
  static String label(String category){int i=Arrays.asList(CATEGORIES).indexOf(category);return i<0?LABELS[8]:LABELS[i];}
  static final class Holiday {
