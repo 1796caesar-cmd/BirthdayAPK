@@ -1,0 +1,868 @@
+[
+  {
+    "id": "new-year",
+    "name": "Новий рік",
+    "category": "state",
+    "month": 1,
+    "day": 1
+  },
+  {
+    "id": "unity",
+    "name": "День Соборності України",
+    "category": "state",
+    "month": 1,
+    "day": 22
+  },
+  {
+    "id": "women",
+    "name": "Міжнародний жіночий день",
+    "category": "state",
+    "month": 3,
+    "day": 8
+  },
+  {
+    "id": "labour",
+    "name": "День праці",
+    "category": "state",
+    "month": 5,
+    "day": 1
+  },
+  {
+    "id": "europe-ua",
+    "name": "День Європи в Україні",
+    "category": "state",
+    "month": 5,
+    "day": 9
+  },
+  {
+    "id": "constitution",
+    "name": "День Конституції України",
+    "category": "state",
+    "month": 6,
+    "day": 28
+  },
+  {
+    "id": "statehood",
+    "name": "День Української Державності",
+    "category": "state",
+    "month": 7,
+    "day": 15
+  },
+  {
+    "id": "flag",
+    "name": "День Державного Прапора України",
+    "category": "state",
+    "month": 8,
+    "day": 23
+  },
+  {
+    "id": "independence",
+    "name": "День Незалежності України",
+    "category": "state",
+    "month": 8,
+    "day": 24
+  },
+  {
+    "id": "defenders",
+    "name": "День захисників і захисниць України",
+    "category": "state",
+    "month": 10,
+    "day": 1
+  },
+  {
+    "id": "dignity",
+    "name": "День Гідності та Свободи",
+    "category": "state",
+    "month": 11,
+    "day": 21
+  },
+  {
+    "id": "army",
+    "name": "День Збройних Сил України",
+    "category": "state",
+    "month": 12,
+    "day": 6
+  },
+  {
+    "id": "basil",
+    "name": "Обрізання Господнє. День святого Василія Великого",
+    "category": "religious",
+    "month": 1,
+    "day": 1
+  },
+  {
+    "id": "epiphany",
+    "name": "Богоявлення (Водохреще)",
+    "category": "religious",
+    "month": 1,
+    "day": 6
+  },
+  {
+    "id": "meeting",
+    "name": "Стрітення Господнє",
+    "category": "religious",
+    "month": 2,
+    "day": 2
+  },
+  {
+    "id": "annunciation",
+    "name": "Благовіщення Пресвятої Богородиці",
+    "category": "religious",
+    "month": 3,
+    "day": 25
+  },
+  {
+    "id": "peter-paul",
+    "name": "День святих апостолів Петра і Павла",
+    "category": "religious",
+    "month": 6,
+    "day": 29
+  },
+  {
+    "id": "maccabees",
+    "name": "Маковія (Медовий Спас)",
+    "category": "religious",
+    "month": 8,
+    "day": 1
+  },
+  {
+    "id": "transfiguration",
+    "name": "Преображення Господнє (Яблучний Спас)",
+    "category": "religious",
+    "month": 8,
+    "day": 6
+  },
+  {
+    "id": "dormition",
+    "name": "Успіння Пресвятої Богородиці",
+    "category": "religious",
+    "month": 8,
+    "day": 15
+  },
+  {
+    "id": "mary-birth",
+    "name": "Різдво Пресвятої Богородиці",
+    "category": "religious",
+    "month": 9,
+    "day": 8
+  },
+  {
+    "id": "cross",
+    "name": "Воздвиження Хреста Господнього",
+    "category": "religious",
+    "month": 9,
+    "day": 14
+  },
+  {
+    "id": "protection",
+    "name": "Покрова Пресвятої Богородиці",
+    "category": "religious",
+    "month": 10,
+    "day": 1
+  },
+  {
+    "id": "archangel",
+    "name": "Собор архістратига Михаїла",
+    "category": "religious",
+    "month": 11,
+    "day": 8
+  },
+  {
+    "id": "mary-entry",
+    "name": "Введення в храм Пресвятої Богородиці",
+    "category": "religious",
+    "month": 11,
+    "day": 21
+  },
+  {
+    "id": "andrew",
+    "name": "День святого Андрія Первозваного",
+    "category": "religious",
+    "month": 11,
+    "day": 30
+  },
+  {
+    "id": "nicholas",
+    "name": "День святого Миколая",
+    "category": "religious",
+    "month": 12,
+    "day": 6
+  },
+  {
+    "id": "christmas-eve",
+    "name": "Святвечір",
+    "category": "religious",
+    "month": 12,
+    "day": 24
+  },
+  {
+    "id": "christmas",
+    "name": "Різдво Христове",
+    "category": "religious",
+    "month": 12,
+    "day": 25
+  },
+  {
+    "id": "palm",
+    "name": "Вербна неділя",
+    "category": "religious",
+    "rule": "easter",
+    "offset": -7
+  },
+  {
+    "id": "good-friday",
+    "name": "Страсна п’ятниця",
+    "category": "religious",
+    "rule": "easter",
+    "offset": -2
+  },
+  {
+    "id": "easter",
+    "name": "Великдень",
+    "category": "religious",
+    "rule": "easter",
+    "offset": 0
+  },
+  {
+    "id": "ascension",
+    "name": "Вознесіння Господнє",
+    "category": "religious",
+    "rule": "easter",
+    "offset": 39
+  },
+  {
+    "id": "trinity",
+    "name": "Трійця",
+    "category": "religious",
+    "rule": "easter",
+    "offset": 49
+  },
+  {
+    "id": "customs",
+    "name": "День митника України",
+    "category": "professional",
+    "month": 6,
+    "day": 25
+  },
+  {
+    "id": "police",
+    "name": "День Національної поліції України",
+    "category": "professional",
+    "month": 7,
+    "day": 4
+  },
+  {
+    "id": "accountants",
+    "name": "День бухгалтера та аудитора",
+    "category": "professional",
+    "month": 7,
+    "day": 16
+  },
+  {
+    "id": "journalists",
+    "name": "День журналіста",
+    "category": "professional",
+    "month": 6,
+    "day": 6
+  },
+  {
+    "id": "border",
+    "name": "День прикордонника України",
+    "category": "professional",
+    "month": 4,
+    "day": 30
+  },
+  {
+    "id": "firefighters",
+    "name": "День пожежної охорони",
+    "category": "professional",
+    "month": 4,
+    "day": 17
+  },
+  {
+    "id": "national-guard",
+    "name": "День Національної гвардії України",
+    "category": "professional",
+    "month": 3,
+    "day": 26
+  },
+  {
+    "id": "rescue",
+    "name": "День рятівника",
+    "category": "professional",
+    "month": 9,
+    "day": 17
+  },
+  {
+    "id": "lawyers",
+    "name": "День юриста",
+    "category": "professional",
+    "month": 10,
+    "day": 8
+  },
+  {
+    "id": "post",
+    "name": "Всесвітній день пошти",
+    "category": "professional",
+    "month": 10,
+    "day": 9
+  },
+  {
+    "id": "railway",
+    "name": "День залізничника",
+    "category": "professional",
+    "month": 11,
+    "day": 4
+  },
+  {
+    "id": "culture",
+    "name": "Всеукраїнський день працівників культури та майстрів народного мистецтва",
+    "category": "professional",
+    "month": 11,
+    "day": 9
+  },
+  {
+    "id": "radio",
+    "name": "День працівників радіо, телебачення та зв’язку",
+    "category": "professional",
+    "month": 11,
+    "day": 16
+  },
+  {
+    "id": "prosecutors",
+    "name": "День працівників прокуратури",
+    "category": "professional",
+    "month": 12,
+    "day": 1
+  },
+  {
+    "id": "local-government",
+    "name": "День місцевого самоврядування",
+    "category": "professional",
+    "month": 12,
+    "day": 7
+  },
+  {
+    "id": "court",
+    "name": "День працівників суду",
+    "category": "professional",
+    "month": 12,
+    "day": 15
+  },
+  {
+    "id": "lawyer-bar",
+    "name": "День адвокатури",
+    "category": "professional",
+    "month": 12,
+    "day": 19
+  },
+  {
+    "id": "energy",
+    "name": "День енергетика",
+    "category": "professional",
+    "month": 12,
+    "day": 22
+  },
+  {
+    "id": "land-surveyors",
+    "name": "День землевпорядника",
+    "category": "professional",
+    "rule": "nth",
+    "month": 3,
+    "nth": 2,
+    "weekday": 6
+  },
+  {
+    "id": "builders",
+    "name": "День будівельника",
+    "category": "professional",
+    "rule": "nth",
+    "month": 8,
+    "nth": 2,
+    "weekday": 7
+  },
+  {
+    "id": "educators",
+    "name": "День працівників освіти",
+    "category": "professional",
+    "rule": "nth",
+    "month": 10,
+    "nth": 1,
+    "weekday": 7
+  },
+  {
+    "id": "drivers",
+    "name": "День автомобіліста і дорожника",
+    "category": "professional",
+    "rule": "nth",
+    "month": 10,
+    "nth": -1,
+    "weekday": 7
+  },
+  {
+    "id": "social-worker",
+    "name": "День працівника соціальної сфери",
+    "category": "professional",
+    "rule": "nth",
+    "month": 11,
+    "nth": 1,
+    "weekday": 7
+  },
+  {
+    "id": "agriculture",
+    "name": "День працівників сільського господарства",
+    "category": "professional",
+    "rule": "nth",
+    "month": 11,
+    "nth": 3,
+    "weekday": 7
+  },
+  {
+    "id": "medical",
+    "name": "День медичних працівників",
+    "category": "professional",
+    "month": 7,
+    "day": 27
+  },
+  {
+    "id": "forests",
+    "name": "Міжнародний день лісів",
+    "category": "forestry",
+    "month": 3,
+    "day": 21
+  },
+  {
+    "id": "ranger",
+    "name": "Всесвітній день рейнджера",
+    "category": "forestry",
+    "month": 7,
+    "day": 31
+  },
+  {
+    "id": "forestry-workers",
+    "name": "День працівника лісу",
+    "category": "forestry",
+    "rule": "nth",
+    "month": 9,
+    "nth": 3,
+    "weekday": 7
+  },
+  {
+    "id": "wetlands",
+    "name": "Всесвітній день водно-болотних угідь",
+    "category": "environment",
+    "month": 2,
+    "day": 2
+  },
+  {
+    "id": "wildlife",
+    "name": "Всесвітній день дикої природи",
+    "category": "environment",
+    "month": 3,
+    "day": 3
+  },
+  {
+    "id": "water",
+    "name": "Всесвітній день водних ресурсів",
+    "category": "environment",
+    "month": 3,
+    "day": 22
+  },
+  {
+    "id": "birds",
+    "name": "Міжнародний день птахів",
+    "category": "environment",
+    "month": 4,
+    "day": 1
+  },
+  {
+    "id": "earth",
+    "name": "Міжнародний день Матері-Землі",
+    "category": "environment",
+    "month": 4,
+    "day": 22
+  },
+  {
+    "id": "bees",
+    "name": "Всесвітній день бджіл",
+    "category": "environment",
+    "month": 5,
+    "day": 20
+  },
+  {
+    "id": "biodiversity",
+    "name": "Міжнародний день біологічного різноманіття",
+    "category": "environment",
+    "month": 5,
+    "day": 22
+  },
+  {
+    "id": "environment",
+    "name": "Всесвітній день довкілля",
+    "category": "environment",
+    "month": 6,
+    "day": 5
+  },
+  {
+    "id": "oceans",
+    "name": "Всесвітній день океанів",
+    "category": "environment",
+    "month": 6,
+    "day": 8
+  },
+  {
+    "id": "desertification",
+    "name": "Всесвітній день боротьби з опустелюванням і посухою",
+    "category": "environment",
+    "month": 6,
+    "day": 17
+  },
+  {
+    "id": "nature-conservation",
+    "name": "Всесвітній день охорони природи",
+    "category": "environment",
+    "month": 7,
+    "day": 28
+  },
+  {
+    "id": "clean-air",
+    "name": "Міжнародний день чистого повітря для блакитного неба",
+    "category": "environment",
+    "month": 9,
+    "day": 7
+  },
+  {
+    "id": "ozone",
+    "name": "Міжнародний день охорони озонового шару",
+    "category": "environment",
+    "month": 9,
+    "day": 16
+  },
+  {
+    "id": "animals",
+    "name": "Всесвітній день тварин",
+    "category": "environment",
+    "month": 10,
+    "day": 4
+  },
+  {
+    "id": "soil",
+    "name": "Всесвітній день ґрунтів",
+    "category": "environment",
+    "month": 12,
+    "day": 5
+  },
+  {
+    "id": "mountains",
+    "name": "Міжнародний день гір",
+    "category": "environment",
+    "month": 12,
+    "day": 11
+  },
+  {
+    "id": "ua-environment",
+    "name": "День довкілля в Україні",
+    "category": "environment",
+    "rule": "nth",
+    "month": 4,
+    "nth": 3,
+    "weekday": 6
+  },
+  {
+    "id": "education",
+    "name": "Міжнародний день освіти",
+    "category": "international",
+    "month": 1,
+    "day": 24
+  },
+  {
+    "id": "mother-language",
+    "name": "Міжнародний день рідної мови",
+    "category": "international",
+    "month": 2,
+    "day": 21
+  },
+  {
+    "id": "happiness",
+    "name": "Міжнародний день щастя",
+    "category": "international",
+    "month": 3,
+    "day": 20
+  },
+  {
+    "id": "health",
+    "name": "Всесвітній день здоров’я",
+    "category": "international",
+    "month": 4,
+    "day": 7
+  },
+  {
+    "id": "book",
+    "name": "Всесвітній день книги та авторського права",
+    "category": "international",
+    "month": 4,
+    "day": 23
+  },
+  {
+    "id": "family",
+    "name": "Міжнародний день сім’ї",
+    "category": "international",
+    "month": 5,
+    "day": 15
+  },
+  {
+    "id": "museums",
+    "name": "Міжнародний день музеїв",
+    "category": "international",
+    "month": 5,
+    "day": 18
+  },
+  {
+    "id": "youth",
+    "name": "Міжнародний день молоді",
+    "category": "international",
+    "month": 8,
+    "day": 12
+  },
+  {
+    "id": "literacy",
+    "name": "Міжнародний день грамотності",
+    "category": "international",
+    "month": 9,
+    "day": 8
+  },
+  {
+    "id": "peace",
+    "name": "Міжнародний день миру",
+    "category": "international",
+    "month": 9,
+    "day": 21
+  },
+  {
+    "id": "tourism",
+    "name": "Всесвітній день туризму",
+    "category": "international",
+    "month": 9,
+    "day": 27
+  },
+  {
+    "id": "older",
+    "name": "Міжнародний день людей похилого віку",
+    "category": "international",
+    "month": 10,
+    "day": 1
+  },
+  {
+    "id": "food",
+    "name": "Всесвітній день продовольства",
+    "category": "international",
+    "month": 10,
+    "day": 16
+  },
+  {
+    "id": "un",
+    "name": "День Організації Об’єднаних Націй",
+    "category": "international",
+    "month": 10,
+    "day": 24
+  },
+  {
+    "id": "children",
+    "name": "Всесвітній день дитини",
+    "category": "international",
+    "month": 11,
+    "day": 20
+  },
+  {
+    "id": "disability",
+    "name": "Міжнародний день людей з інвалідністю",
+    "category": "international",
+    "month": 12,
+    "day": 3
+  },
+  {
+    "id": "volunteers",
+    "name": "Міжнародний день волонтера",
+    "category": "international",
+    "month": 12,
+    "day": 5
+  },
+  {
+    "id": "human-rights",
+    "name": "День прав людини",
+    "category": "international",
+    "month": 12,
+    "day": 10
+  },
+  {
+    "id": "kruty",
+    "name": "День пам’яті Героїв Крут",
+    "category": "memorial",
+    "month": 1,
+    "day": 29
+  },
+  {
+    "id": "holocaust",
+    "name": "Міжнародний день пам’яті жертв Голокосту",
+    "category": "memorial",
+    "month": 1,
+    "day": 27
+  },
+  {
+    "id": "heavenly-hundred",
+    "name": "День Героїв Небесної Сотні",
+    "category": "memorial",
+    "month": 2,
+    "day": 20
+  },
+  {
+    "id": "crimea-resistance",
+    "name": "День спротиву окупації Автономної Республіки Крим та міста Севастополя",
+    "category": "memorial",
+    "month": 2,
+    "day": 26
+  },
+  {
+    "id": "chernobyl",
+    "name": "День пам’яті Чорнобильської трагедії",
+    "category": "memorial",
+    "month": 4,
+    "day": 26
+  },
+  {
+    "id": "wwii",
+    "name": "День пам’яті та перемоги над нацизмом у Другій світовій війні 1939–1945 років",
+    "category": "memorial",
+    "month": 5,
+    "day": 8
+  },
+  {
+    "id": "crimean-tatars",
+    "name": "День пам’яті жертв геноциду кримськотатарського народу",
+    "category": "memorial",
+    "month": 5,
+    "day": 18
+  },
+  {
+    "id": "children-war",
+    "name": "День вшанування пам’яті дітей, які загинули внаслідок збройної агресії Російської Федерації проти України",
+    "category": "memorial",
+    "month": 6,
+    "day": 4
+  },
+  {
+    "id": "captivity",
+    "name": "День вшанування пам’яті загиблих у полоні захисників і цивільних осіб",
+    "category": "memorial",
+    "month": 7,
+    "day": 28
+  },
+  {
+    "id": "fallen",
+    "name": "День пам’яті захисників України, які загинули в боротьбі за незалежність, суверенітет і територіальну цілісність України",
+    "category": "memorial",
+    "month": 8,
+    "day": 29
+  },
+  {
+    "id": "babyn-yar",
+    "name": "День пам’яті трагедії Бабиного Яру",
+    "category": "memorial",
+    "month": 9,
+    "day": 29
+  },
+  {
+    "id": "liquidators",
+    "name": "День вшанування учасників ліквідації наслідків аварії на ЧАЕС",
+    "category": "memorial",
+    "month": 12,
+    "day": 14
+  },
+  {
+    "id": "repression",
+    "name": "День пам’яті жертв політичних репресій",
+    "category": "memorial",
+    "rule": "nth",
+    "month": 5,
+    "nth": 3,
+    "weekday": 7
+  },
+  {
+    "id": "holodomor",
+    "name": "День пам’яті жертв голодоморів",
+    "category": "memorial",
+    "rule": "nth",
+    "month": 11,
+    "nth": 4,
+    "weekday": 6
+  },
+  {
+    "id": "valentine",
+    "name": "День святого Валентина",
+    "category": "thematic",
+    "month": 2,
+    "day": 14
+  },
+  {
+    "id": "shevchenko",
+    "name": "День народження Тараса Шевченка",
+    "category": "thematic",
+    "month": 3,
+    "day": 9
+  },
+  {
+    "id": "ukrainian-volunteer",
+    "name": "День українського добровольця",
+    "category": "thematic",
+    "month": 3,
+    "day": 14
+  },
+  {
+    "id": "embroidery-language",
+    "name": "День української писемності та мови",
+    "category": "thematic",
+    "month": 10,
+    "day": 27
+  },
+  {
+    "id": "scarf",
+    "name": "День української хустки",
+    "category": "thematic",
+    "month": 12,
+    "day": 7
+  },
+  {
+    "id": "new-year-eve",
+    "name": "Переддень Нового року",
+    "category": "thematic",
+    "month": 12,
+    "day": 31
+  },
+  {
+    "id": "mother",
+    "name": "День матері",
+    "category": "thematic",
+    "rule": "nth",
+    "month": 5,
+    "nth": 2,
+    "weekday": 7
+  },
+  {
+    "id": "vyshyvanka",
+    "name": "День вишиванки",
+    "category": "thematic",
+    "rule": "nth",
+    "month": 5,
+    "nth": 3,
+    "weekday": 4
+  },
+  {
+    "id": "father",
+    "name": "День батька",
+    "category": "thematic",
+    "rule": "nth",
+    "month": 6,
+    "nth": 3,
+    "weekday": 7
+  }
+]
