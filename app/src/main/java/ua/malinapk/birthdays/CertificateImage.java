@@ -92,9 +92,15 @@ final class CertificateImage {
 
   Paint.FontMetrics metrics=paint.getFontMetrics();
   float baseline=y-(metrics.ascent+metrics.descent)/2f;
+  // Dark green rounded date plate, sized to the text.
+  float horizontalPadding=paint.getTextSize()*.75f;
+  float verticalPadding=paint.getTextSize()*.24f;
+  float halfWidth=paint.measureText(text)/2f+horizontalPadding;
+  float halfHeight=(metrics.descent-metrics.ascent)/2f+verticalPadding;
+  paint.setColor(Color.rgb(24, 73, 34));
+  canvas.drawRoundRect(x-halfWidth,y-halfHeight,x+halfWidth,y+halfHeight,halfHeight,halfHeight,paint);
+
   paint.setColor(Color.WHITE);
-  paint.setStyle(Paint.Style.FILL);
-  paint.setStrokeWidth(0f);
   canvas.drawText(text,x,baseline,paint);
  }
 }
